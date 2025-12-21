@@ -26,7 +26,7 @@ Deployment
 •	Frontend Hosting: Netlify
 •	Version Control: GitHub
 ________________________________________
-Setup Instructions (Local)
+Setup Instructions (Local+Deployed online)
 1️⃣ Clone the Repository
 git clone https://github.com/jatinverma2004/-Secure-User-Profile-Access-Control-System.git
 cd secure-user-profile
@@ -81,7 +81,7 @@ Response:
   "created_at": "2025-01-01T10:00:00"
 }
 ________________________________________
-🗄 Database Schema
+ Database Schema
 User Table
 Field	Type	Description
 id	Integer	Primary Key
@@ -91,7 +91,7 @@ password_hash	String	Hashed password
 aadhaar	String	Government ID
 created_at	DateTime	Account creation time
 ________________________________________
-🤖 AI Tool Usage Log (MANDATORY)
+ AI Tool Usage Log 
 AI Tools Used
 •	ChatGPT was used extensively during development.
 AI-Assisted Tasks
@@ -119,4 +119,5 @@ Final Notes
 •	Project follows assignment guidelines strictly
 ________________________________________
 © 2025 SecurePortal. All rights reserved.
+
 
