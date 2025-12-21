@@ -49,26 +49,20 @@ export default function Profile() {
       <p><strong>Aadhaar:</strong> {profile.aadhaar}</p>
       <p><strong>Account Created:</strong> {new Date(profile.created_at).toLocaleString()}</p>
 
-      
-
-    <button
-        onClick={() => {
-            localStorage.removeItem("token");
-            window.location.reload();
-        }}
+      <button
+        onClick={logout}
         style={{
-            padding: "10px 18px",
-            borderRadius: "8px",
-            background: "#ef4444",
-            color: "#fff",
-            border: "none",
-            cursor: "pointer",
-            marginTop: "20px",
-            }}
-        >
-            Logout
-        </button>
-
+          padding: "10px 18px",
+          borderRadius: "8px",
+          background: "#ef4444",
+          color: "#fff",
+          border: "none",
+          cursor: "pointer",
+          marginTop: "20px",
+        }}
+      >
+        Logout
+      </button>
     </div>
   );
 }
