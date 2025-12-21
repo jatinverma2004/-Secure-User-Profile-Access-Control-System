@@ -1,0 +1,16 @@
+Technology Stack
+Backend
+•	Framework: FastAPI (Python)
+•	Authentication: JWT (JSON Web Tokens)
+•	ORM: SQLAlchemy
+•	Database: SQLite (persistent)
+•	Security: Password hashing with bcrypt
+Frontend
+•	Framework: React (Create React App)
+•	Styling: Custom CSS (lux-style UI)
+•	API Communication: Fetch API
+•	Hosting: Netlify
+Deployment
+•	Backend Hosting: Render
+•	Frontend Hosting: Netlify
+•	Version Control: GitHub
